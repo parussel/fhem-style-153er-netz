@@ -21,12 +21,14 @@ jQuery(document).ready(function ($) {
 
     var themeVersion = '1.0.4';
 
-    // Point the browser at this edition's favicon and bust the old shared FHEM icon cache.
-    var themeCssHref = $('link[rel="stylesheet"][href*="153er_netzstyle.css"]').first().attr('href');
-    if (themeCssHref) {
-        var themeCssPath = new URL(themeCssHref, window.location.href).pathname;
-        var themeRoot = themeCssPath.substring(0, themeCssPath.indexOf('/pgm2/'));
-        $('link[rel~="icon"]').attr('href', themeRoot + '/images/153er_netz/favicon.ico?v=' + themeVersion);
+    // Resolve the favicon from this script, including on pages using pgm2/style.css.
+    var themeScriptSrc = $('script[src]').filter(function () {
+        return /\/pgm2\/153er_netz\.js(?:[?#]|$)/.test(this.src);
+    }).first().attr('src');
+    if (themeScriptSrc) {
+        var themeScriptUrl = new URL(themeScriptSrc, window.location.href);
+        var faviconUrl = new URL('../images/153er_netz/favicon.ico?v=' + themeVersion, themeScriptUrl);
+        $('link[rel~="icon"]').attr('href', faviconUrl.href);
     }
 
     // attr WEB hiddenroom input -> Ansicht anpassen

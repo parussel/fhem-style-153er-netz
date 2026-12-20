@@ -11,7 +11,7 @@ UPD 2026-10-16_22:39:39 6250 www/images/153er_netz/router.svg
 UPD 2026-10-16_22:39:39 2329 www/images/153er_netz/smartphone.svg
 UPD 2026-10-16_22:39:39 2274 www/images/153er_netz/tv.svg
 UPD 2026-10-16_22:39:39 6623 www/images/153er_netz/weather.svg
-UPD 2026-10-17_00:17:16 8993 www/pgm2/153er_netz.js
+UPD 2026-12-20_22:37:48 9013 www/pgm2/153er_netz.js
 UPD 2026-10-16_22:39:39 6259 www/pgm2/153er_netzfloorplanstyle.css
 UPD 2026-10-16_22:39:39 36931 www/pgm2/153er_netzstyle.css
 UPD 2026-10-16_22:39:39 2995 www/pgm2/153er_netzsvg_defs.svg
